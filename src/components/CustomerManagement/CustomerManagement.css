@@ -1,38 +1,4 @@
-.dashboard-container {
-  padding: 20px;
-  font-family: Arial, sans-serif;
-  background: #f4f6f8;
-  min-height: 100vh;
-}
-.dashboard-container h2 {
-  color: #1a73e8;
-  text-align: center;
-}
-.customer-card {
-  background: white;
-  padding: 15px;
-  margin: 15px auto;
-  width: 400px;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
-}
-.customer-list {
-  width: 80%;
-  margin: auto;
-  background: white;
-  padding: 20px;
-  border-radius: 10px;
-}
-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-th, td {
-  padding: 10px;
-  border: 1px solid #ddd;
-  text-align: left;
-}
-th {
-  background: #1a73e8;
-  color: white;
-}
+.dashboard { padding: 20px; font-family: Arial, sans-serif; }
+.cards { display: flex; gap: 15px; margin: 20px 0; }
+.card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; min-width: 150px; }
+button { margin-right: 10px; padding: 10px 15px; cursor: pointer; }
